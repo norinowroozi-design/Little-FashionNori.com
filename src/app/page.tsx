@@ -1,5 +1,9 @@
 // Class project
 
+import Header from "./components/Header";
+import Main from "./components/Main";
+import Footer from "./components/Footer";
+
 // import { useState } from "react"
 
 // import { finalizeBundlerFromConfig } from "next/dist/lib/bundler";
@@ -220,10 +224,9 @@
 //  )
 //  }
 
-// 
+//
 
-
-// Calculator 
+// Calculator
 
 // "use client";
 
@@ -350,20 +353,17 @@
 
 // Finish Cal
 
-import React from 'react'
-import Project from './component/page'
-// import Page from './components/Practice'
-
-export default function Main() {
+export default function Home() {
   return (
-  <div>
-    {/* <Page/> */}
-    <Project/>
-  </div>
-  )
+    <div>
+      <Header/>
+      <br />
+      <Main/>
+      <br />
+      <Footer/>
+    </div>
+  );
 }
-
-
 
 
 
