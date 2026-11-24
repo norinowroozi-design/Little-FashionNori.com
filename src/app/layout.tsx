@@ -1,4 +1,6 @@
 
+import Header from "./Component/Header";
+import Loader from "./Component/loader";
 import "./globals.css";
 
 export default function RootLayout({
@@ -6,6 +8,10 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html>
+      <div>
+      <Loader/>
+      </div>
+      <Header/>
       <body>{children}</body>
     </html>
   );
