@@ -1,6 +1,6 @@
 import "./globals.css";
-import Footer from "./Components/Footer";
-import Header from "./Components/Header";
+import Footer from "./Components/footer";
+import Header from "./Components/header";
 
 
 
@@ -8,15 +8,12 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html>
+      <Header/>
       <body>
-        {/* Header */}
-        <Header/>
-        {/* Main page content */}
         {children}
-        {/* Footer */}
-        <Footer/>
       </body>
+      <Footer/>
     </html>
   );
 }
