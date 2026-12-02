@@ -1,6 +1,8 @@
 import "./globals.css";
-import Header from "./Components/header";
-import Footer from "./Components/footer";
+import Footer from "./Components/Footer";
+import Header from "./Components/Header";
+
+
 
 export default function RootLayout({
   children,
@@ -9,11 +11,11 @@ export default function RootLayout({
     <html lang="en">
       <body>
         {/* Header */}
-        <Header />
+        <Header/>
         {/* Main page content */}
         {children}
         {/* Footer */}
-        <Footer />
+        <Footer/>
       </body>
     </html>
   );
